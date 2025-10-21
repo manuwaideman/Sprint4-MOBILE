@@ -1,38 +1,57 @@
-# XP Mobile – Sprint 3
-
-Aplicativo desenvolvido em **React Native (Expo)** como parte da disciplina Mobile Development and IoT.  
-Este projeto atende aos critérios definidos para a **Sprint 3**: tela de login persistida em AsyncStorage, navegação por abas (Tab Navigation) e implementação de múltiplas telas funcionais.
-
----
-
-## 📖 Sobre o Projeto XP Learn&Invest
-
-O app faz parte do **Challenge XP Learn&Invest**, um case que simula o desenvolvimento de soluções digitais voltadas ao mercado financeiro.  
-A proposta é criar um aplicativo que ajude **investidores iniciantes** a entender melhor seus investimentos, organizar sua carteira e receber orientações sobre produtos financeiros.
-
-O projeto também busca refletir a realidade de uma grande instituição financeira como a **XP Inc.**, trazendo para o ambiente acadêmico um desafio prático que combina **educação financeira**, **tecnologia mobile** e **experiência do usuário**.
+# 📱 XP Mobile – Sprint 4  
+**Aplicativo Inova Invest**  
+Desenvolvido em React Native (Expo) como parte da disciplina **Mobile Development and IoT** da FIAP.  
+Este projeto dá continuidade à Sprint 3, com **melhorias de design, login local e refinamento de usabilidade**.
 
 ---
 
-## 🎯 Objetivo do Aplicativo
+## 🧭 Sobre o Projeto  
+O app faz parte do *Challenge XP Learn&Invest*, simulando o desenvolvimento de uma solução digital para educação e controle financeiro.  
+A proposta é apoiar o investidor iniciante em sua jornada de aprendizado, oferecendo uma visão simples da carteira, ações rápidas e conteúdos educativos.
 
-O aplicativo tem como objetivo principal **apoiar o investidor na sua jornada de aprendizado e tomada de decisão**, oferecendo:
+O projeto foi evoluído da Sprint 3, resultando em uma versão mais estável e apresentável para o **Next FIAP 2025**.
 
-- **Login com persistência de sessão**: simulação de autenticação simples, que garante acesso personalizado ao app.  
-- **Visão geral da carteira**: permite acompanhar a distribuição dos investimentos de forma visual (gráficos e progressos).  
-- **Trilhas de educação**: conteúdos e links externos que ajudam o usuário a aprender sobre diferentes tipos de investimento.  
-- **Ações rápidas**: atalhos para as principais funcionalidades, simulando um fluxo real de plataforma financeira.  
-- **Configurações e suporte**: seção para gerenciar a sessão do usuário e facilitar a navegação.  
+---
 
-A ideia é entregar um **MVP funcional**, que pode evoluir em sprints futuras para incluir integração com APIs, simulações de investimentos e recomendações personalizadas.
+## 🎯 Objetivos do Aplicativo
+- **Login local persistido** em AsyncStorage (sem dependência do Firebase Auth).  
+- **Visão geral da carteira** com gráfico de linha e resumo financeiro.  
+- **Ações rápidas:** Novo aporte → Investimentos / Descubra seu perfil → Educação.  
+- **Gestão de investimentos:** Adição, edição e exclusão com persistência no Firebase Firestore.  
+- **Trilhas de educação:** Links externos para conteúdos financeiros.  
+- **Design aprimorado:** Nova logo (Inova Invest), cores mais equilibradas e interface responsiva.  
+- **Configurações:** Exibição de informações e botão de logout funcional.
+
+---
+
+## 🧩 Evoluções da Sprint 3 → Sprint 4
+| Área | Sprint 3 | Sprint 4 (Melhorias e Next) |
+|------|-----------|------------------------------|
+| **Login** | Simulação simples com AsyncStorage | Refeito com fluxo persistente e botão de logout |
+| **Banco de dados** | Sem persistência | Integração com Firebase (Firestore) |
+| **Design** | Layout básico | Novo tema, cores, logo e cards redesenhados |
+| **Home** | Conteúdo estático | Dados dinâmicos e botões com navegação funcional |
+| **Investimentos** | Apenas mock local | CRUD completo conectado ao Firebase |
+| **Educação** | Textos simples | Trilhas e links externos otimizados |
+| **README / Evidências** | Sprint 3 | Atualizado com descrição detalhada e novas capturas |
 
 ---
 
 ## 👥 Integrantes
-- Manoella Herrerias Waideman – RM98906  
-- Victor Hugo Andrade – RM550996  
-- Gustavo Kawamura Christofani – RM99679  
-- Felipe Capriotti – RM98460  
+- **Manoella Herrerias Waideman** – RM 98906  
+- **Victor Hugo Andrade** – RM 550996  
+- **Gustavo Kawamura Christofani** – RM 99679  
+- **Felipe Capriotti** – RM 98460  
+
+---
+
+## ⚙️ Tecnologias Utilizadas
+- React Native (Expo)  
+- React Navigation (Stack + Bottom Tabs)  
+- Firebase (Firestore)  
+- AsyncStorage  
+- Vector Icons  
+- TypeScript  
 
 ---
 
@@ -40,7 +59,7 @@ A ideia é entregar um **MVP funcional**, que pode evoluir em sprints futuras pa
 
 1. Clone o repositório:
    ```bash
-   git clone  https://github.com/manuwaideman/Sprint3-MOBILE.git
+   git clone  https://github.com/manuwaideman/Sprint4-MOBILE.git
    cd xp-mobile
    ```
 
@@ -58,36 +77,24 @@ A ideia é entregar um **MVP funcional**, que pode evoluir em sprints futuras pa
 
 Use as credenciais abaixo para acessar o app:
 
-- **E-mail:** `aluno@fiap.com`  
+- **E-mail:** `manoella@inova.com`  
 - **Senha:** `123456`
 
 Essas credenciais são apenas para simulação local.
 
 ---
 
-## 📱 Telas Implementadas
+## ✅ Critérios da Sprint 4
 
-- **Login** → autenticação com AsyncStorage  
-- **Home** → cards de resumo e ações rápidas  
-- **Portfolio** → alocação de investimentos com barras de progresso  
-- **Educação** → lista de trilhas e links externos  
-- **Configurações** → perfil e botão de logout  
-
----
-
-## ✅ Critérios da Sprint 3
-
-- [x] Tab Navigation com 3–5 telas  
-- [x] Tela de Login persistida em AsyncStorage  
-- [x] Organização mínima em pastas (`screens/`)  
-- [x] Conteúdo funcional em cada tela  
-- [x] README com integrantes, instruções e credenciais  
+- [x] Login persistido (local)
+- [x] Tab Navigation com múltiplas telas
+- [x] CRUD de investimentos integrado ao Firebase
+- [x] Temas e estilo coeso  
+- [x] README evidenciando melhorias da sprint anterior
+- [x] Pastas organizadas em src/screens, components, services, assets
 
 ---
 
-## ⚙️ Tecnologias
-
-- React Native (Expo)  
-- React Navigation (Stack + Bottom Tabs)  
-- AsyncStorage  
-- Vector Icons  
+## Resumo
+O projeto evoluiu significativamente entre as Sprints 3 e 4, tornando-se uma aplicação mais completa e próxima de um MVP real.
+O foco principal desta entrega foi consolidar o design, reforçar a persistência de dados e preparar o aplicativo para apresentação no Next FIAP 2025.
