@@ -1,34 +1,34 @@
-import React from 'react';
-import { View, Text, Pressable, Alert } from 'react-native';
-import AsyncStorage from '@react-native-async-storage/async-storage';
-import Card from '../components/Card';
-import { theme } from '../theme';
+import React from "react";
+import { View, Text, TouchableOpacity, Alert } from "react-native";
+import { theme } from "../theme";
 
-export default function SettingsScreen() {
-  const onLogout = async () => {
-    await AsyncStorage.removeItem('@xp:user');
-    Alert.alert('Sessão encerrada', 'Reabra o app para voltar ao Login (fluxo mínimo).');
+type Props = { onSignOut: () => Promise<void> | void };
+
+export default function SettingsScreen({ onSignOut }: Props) {
+  const handleLogout = () => {
+    Alert.alert("Sair", "Deseja sair da sua conta?", [
+      { text: "Cancelar", style: "cancel" },
+      { text: "Sair", style: "destructive", onPress: () => onSignOut() },
+    ]);
   };
 
   return (
-    <View style={{ flex:1, padding: theme.spacing(2), backgroundColor: theme.colors.bg, gap: theme.spacing(2) }}>
-      <Card title="Perfil">
-        <Text style={{ color: theme.colors.subtext }}>aluno@fiap.com</Text>
-      </Card>
+    <View style={{ flex: 1, backgroundColor: theme.colors.bg, padding: 20, justifyContent: "space-between" }}>
+      <View>
+        <Text style={{ fontSize: 22, fontWeight: "700", color: theme.colors.text, marginBottom: 20 }}>
+          Configurações
+        </Text>
+        <Text style={{ fontSize: 16, color: theme.colors.subtext, lineHeight: 22 }}>
+          Gerencie preferências da sua conta.
+        </Text>
+      </View>
 
-      <Card>
-        <Pressable
-          onPress={onLogout}
-          style={{
-            backgroundColor: theme.colors.primary,
-            padding: theme.spacing(1.5),
-            borderRadius: theme.radii.md,
-            alignItems: 'center',
-          }}
-        >
-          <Text style={{ color: '#fff', fontWeight: 'bold' }}>Sair</Text>
-        </Pressable>
-      </Card>
+      <TouchableOpacity
+        onPress={handleLogout}
+        style={{ backgroundColor: theme.colors.danger, paddingVertical: 14, borderRadius: theme.radii.lg, alignItems: "center" }}
+      >
+        <Text style={{ color: "#fff", fontSize: 16, fontWeight: "600" }}>Sair da conta</Text>
+      </TouchableOpacity>
     </View>
   );
 }

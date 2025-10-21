@@ -1,33 +1,36 @@
 export const theme = {
   colors: {
-    primary: '#ed145b', // FIAP
-    text: '#111',
-    subtext: '#666',
-    bg: '#f7f7f9',
-    card: '#ffffff',
-    border: '#eee',
-    success: '#12a454',
-    warning: '#f2c94c',
+    primary: "#F2B705",
+    primaryDark: "#D9A404",
+    bg: "#FFFFFF",
+    bgDark: "#121212",
+    card: "#F8F8F8",
+    text: "#1E1E1E",
+    subtext: "#7A7A7A",
+    success: "#4CAF50",
+    danger: "#E53935",
+    border: "#E0E0E0",
+    placeholder: "#BDBDBD",
   },
-  radii: {
-    md: 12,
-    lg: 16,
-    pill: 999,
+
+  space: (n: number) => 8 * n,
+
+  // objeto de referência
+  spacing: { xs: 4, sm: 8, md: 16, lg: 24, xl: 32 },
+
+  fonts: {
+    regular: "System",
+    medium: "System",
+    bold: "System",
+    sizes: { xs: 12, sm: 14, md: 16, lg: 20, xl: 28, title: 34 },
   },
-  spacing: (n: number) => n * 8,
-  shadow: {
-    card: {
-      shadowColor: '#000',
-      shadowOpacity: 0.08,
-      shadowRadius: 8,
-      shadowOffset: { width: 0, height: 3 },
-      elevation: 4,
-    },
-  },
-  font: {
-    title: 22,
-    h2: 18,
-    body: 14,
-    small: 12,
+
+  radii: { xs: 4, sm: 8, md: 12, lg: 20, xl: 28, pill: 50 },
+  get radius() { return this.radii; },
+
+  shadows: {
+    light:  { shadowColor: "#000", shadowOffset: { width: 0, height: 1 }, shadowOpacity: 0.1, shadowRadius: 2, elevation: 2 },
+    medium: { shadowColor: "#000", shadowOffset: { width: 0, height: 3 }, shadowOpacity: 0.2, shadowRadius: 4, elevation: 3 },
+    heavy:  { shadowColor: "#000", shadowOffset: { width: 0, height: 6 }, shadowOpacity: 0.3, shadowRadius: 6, elevation: 6 },
   },
 };
